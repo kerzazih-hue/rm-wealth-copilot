@@ -16,3 +16,6 @@ run: streamlit run app.py --server.port 8508
 
 Link AUM with Asset Allocation or make new investment proposal.
 Available cash: check the percentage, suggest strategies - wether invest cash if will to, win Net New Money (share of wallet), and/or take profits on risky positions. SNB 0% and below, good for banking sector.
+
+### Model-Agnostic Compatibility
+Runs out-of-the-box on Google Gemini's free tier for zero-cost testing, and uses Anthropic's XML tag schema (`<ROLE>`, `<DO_NOT_EXCLUSIONS>`) for seamless compatibility with **Claude Sonnet / Haiku**.
